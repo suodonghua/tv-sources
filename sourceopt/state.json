@@ -15,11 +15,11 @@
     "spider": "./jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
     "spider_ok": 1.0,
     "size": 27643,
-    "star": 13714,
-    "fork": 4675,
+    "star": 13748,
+    "fork": 4682,
     "days": 1,
     "note": "12577 star / fork 4383，日更，gao 的上游",
-    "score": 0.9787783896269301,
+    "score": 0.978830474343367,
     "detail": "sites=135 spider_ok=1.00 form=single"
   },
   "live": {
