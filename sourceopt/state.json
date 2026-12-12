@@ -14,12 +14,12 @@
     "lives": 5,
     "spider": "./jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
     "spider_ok": 1.0,
-    "size": 27641,
-    "star": 13813,
-    "fork": 4700,
+    "size": 27092,
+    "star": 13839,
+    "fork": 4705,
     "days": 0,
     "note": "12577 star / fork 4383，日更，gao 的上游",
-    "score": 0.9798154046687105,
+    "score": 0.9798541677416913,
     "detail": "sites=135 spider_ok=1.00 form=single"
   },
   "live": {
@@ -29,16 +29,16 @@
     "path": "tv/iptv4.m3u",
     "url": "https://gh-proxy.com/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
     "form": "m3u",
-    "channels": 337,
-    "groups": 337,
+    "channels": 309,
+    "groups": 309,
     "alive_rate": 1.0,
     "alive_sample": 8,
-    "size": 80297,
-    "star": 11079,
-    "fork": 1580,
+    "size": 72949,
+    "star": 11293,
+    "fork": 1614,
     "days": 0,
     "note": "10075 star（你当前在用）",
-    "score": 0.9403330310091085,
-    "detail": "channels=337 alive=1.0(8抽样)"
+    "score": 0.926739391424032,
+    "detail": "channels=309 alive=1.0(8抽样)"
   }
 }
