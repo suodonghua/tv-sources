@@ -1,11 +1,11 @@
 # 源择优报告
 
-生成时间：2026-12-22T01:24:11+00:00
+生成时间：2026-12-22T23:50:11+00:00
 
 ## 当前生效
 
 - **电影聚合**：`qist/tvbox` / `0825.json` — 分数 0.980
-- **网络直播**：`vbskycn/iptv` / `tv/iptv4.m3u` — 分数 0.933
+- **网络直播**：`vbskycn/iptv` / `tv/iptv4.m3u` — 分数 0.935
 
 ## 本次排名
 
@@ -24,12 +24,12 @@
 
 | # | 仓库 | 详情 | 分数 |
 |---|---|---|---|
-| 1 | `vbskycn/iptv` | channels=320 alive=1.0(8抽样) | 0.933 |
-| 2 | `Supprise0901/TVBox_live` | channels=785 alive=1.0(8抽样) | 0.926 |
-| 3 | `CCSH/IPTV` | channels=5241 alive=0.875(8抽样) | 0.879 |
+| 1 | `vbskycn/iptv` | channels=325 alive=1.0(8抽样) | 0.935 |
+| 2 | `Supprise0901/TVBox_live` | channels=816 alive=1.0(8抽样) | 0.926 |
+| 3 | `CCSH/IPTV` | channels=5250 alive=0.75(8抽样) | 0.835 |
 | 4 | `fanmingming/live` | channels=94 alive=None(0抽样) | 0.664 |
-| 5 | `YanG-1989/m3u` | channels=123 alive=0.0(8抽样) | 0.425 |
-| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.416 |
+| 5 | `YanG-1989/m3u` | channels=123 alive=0.375(8抽样) | 0.556 |
+| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.415 |
 
 > ✅ 已切换：同一源，刷新内容
 
