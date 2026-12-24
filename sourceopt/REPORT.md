@@ -1,6 +1,6 @@
 # 源择优报告
 
-生成时间：2026-12-23T23:45:10+00:00
+生成时间：2026-12-24T23:28:55+00:00
 
 ## 当前生效
 
@@ -24,12 +24,12 @@
 
 | # | 仓库 | 详情 | 分数 |
 |---|---|---|---|
-| 1 | `Supprise0901/TVBox_live` | channels=717 alive=1.0(8抽样) | 0.926 |
-| 2 | `vbskycn/iptv` | channels=302 alive=0.75(8抽样) | 0.836 |
-| 3 | `CCSH/IPTV` | channels=5239 alive=0.75(8抽样) | 0.835 |
+| 1 | `Supprise0901/TVBox_live` | channels=744 alive=1.0(8抽样) | 0.926 |
+| 2 | `vbskycn/iptv` | channels=318 alive=0.875(8抽样) | 0.888 |
+| 3 | `CCSH/IPTV` | channels=5236 alive=0.875(8抽样) | 0.879 |
 | 4 | `fanmingming/live` | channels=94 alive=None(0抽样) | 0.664 |
-| 5 | `YanG-1989/m3u` | channels=123 alive=0.375(8抽样) | 0.555 |
-| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.415 |
+| 5 | `YanG-1989/m3u` | channels=123 alive=0.0(8抽样) | 0.423 |
+| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.414 |
 
 > ⏸ 保持不动：保持现有（新 0.926 需超过 1.076 才换）
 
