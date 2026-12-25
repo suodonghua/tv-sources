@@ -1,6 +1,6 @@
 # 源择优报告
 
-生成时间：2026-12-24T23:28:55+00:00
+生成时间：2026-12-25T23:27:22+00:00
 
 ## 当前生效
 
@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1 | `qist/tvbox` | sites=135 spider_ok=1.00 form=single | 0.980 |
 | 2 | `Lightconer/tvbox-ysc-config` | sites=48 spider_ok=0.50 form=multi | 0.852 |
-| 3 | `mrgaoshuiquan/tvbox-config` | sites=52 spider_ok=1.00 form=single | 0.692 |
+| 3 | `mrgaoshuiquan/tvbox-config` | sites=52 spider_ok=1.00 form=single | 0.695 |
 | 4 | `gaotianliuyun/gao` | sites=135 spider_ok=1.00 form=single | 0.617 |
 
 > ✅ 已切换：同一源，刷新内容
@@ -24,12 +24,12 @@
 
 | # | 仓库 | 详情 | 分数 |
 |---|---|---|---|
-| 1 | `Supprise0901/TVBox_live` | channels=744 alive=1.0(8抽样) | 0.926 |
-| 2 | `vbskycn/iptv` | channels=318 alive=0.875(8抽样) | 0.888 |
-| 3 | `CCSH/IPTV` | channels=5236 alive=0.875(8抽样) | 0.879 |
+| 1 | `Supprise0901/TVBox_live` | channels=742 alive=1.0(8抽样) | 0.926 |
+| 2 | `CCSH/IPTV` | channels=4800 alive=0.875(8抽样) | 0.879 |
+| 3 | `vbskycn/iptv` | channels=309 alive=0.75(8抽样) | 0.840 |
 | 4 | `fanmingming/live` | channels=94 alive=None(0抽样) | 0.664 |
 | 5 | `YanG-1989/m3u` | channels=123 alive=0.0(8抽样) | 0.423 |
-| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.414 |
+| 6 | `ngo5/IPTV` | channels=158 alive=0.0(8抽样) | 0.413 |
 
 > ⏸ 保持不动：保持现有（新 0.926 需超过 1.076 才换）
 
